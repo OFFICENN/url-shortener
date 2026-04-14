@@ -21,6 +21,7 @@ alwaysApply: true
 
 ## 備考
 
+- **Git**: アプリは各フォルダ内の独立リポジトリ（`char-counter` → `github.com/OFFICENN/char-counter` など）。`Cursol_App` は進捗・ルール・ドキュメント用のメタリポジトリ（アプリ本体のフォルダは含めない）。
 - unit-converter に Vercel で⚠マークあり（要確認）
 - char-counter が2つデプロイされている（char-counter-red / char-counter-vx2b）
 - color-converter の Vercel URL は未確認（ダッシュボードに表示なし）
