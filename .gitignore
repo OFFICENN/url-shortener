@@ -1,0 +1,27 @@
+# 各アプリはフォルダ内の独立 Git / GitHub リポジトリで管理（ルートの Git には含めない）
+char-counter/
+json-formatter/
+base64-tool/
+business-card-manager/
+color-converter/
+date-calculator/
+image-compressor/
+password-generator/
+qr-generator/
+seo-checker/
+unit-converter/
+
+# dependencies & build artifacts
+**/node_modules/
+**/dist/
+**/.vite/
+
+# local env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.local

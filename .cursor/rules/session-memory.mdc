@@ -1,0 +1,27 @@
+---
+description: 完成済みアプリのURL一覧と作業記録
+alwaysApply: true
+---
+
+# 完成済みアプリ一覧（表内9件 / 50本計画）
+
+| # | アプリ名 | フォルダ名 | Vercel URL |
+|---|---------|-----------|-----------|
+| 1 | 文字カウンター | char-counter | https://char-counter-red.vercel.app |
+| 2 | JSON整形ツール | json-formatter | https://json-formatter-phi-three.vercel.app |
+| 3 | パスワード生成ツール | password-generator | https://password-generator-kappa-orpin.vercel.app |
+| 4 | QRコード生成ツール | qr-generator | https://qr-generator-eight-red.vercel.app |
+| 5 | カラーコード変換アプリ | color-converter | ※URLは未確認 |
+| 6 | 年齢・日数計算アプリ | date-calculator | https://date-calculator-phi.vercel.app |
+| 7 | 単位変換アプリ | unit-converter | https://unit-converter-alpha-one.vercel.app |
+| 8 | Base64エンコード/デコード | base64-tool | https://base64-tool-eight.vercel.app |
+| 46 | 名刺管理（画像OCR・CSV） | business-card-manager | ※デプロイ後にURL追記 |
+
+次の作業: #9 URLエンコード/デコード (url-encoder)／#46 `business-card-manager` の Vercel URL 確定
+
+## 備考
+
+- unit-converter に Vercel で⚠マークあり（要確認）
+- char-counter が2つデプロイされている（char-counter-red / char-counter-vx2b）
+- color-converter の Vercel URL は未確認（ダッシュボードに表示なし）
+- 新しいアプリ完成時はこの一覧にURLを追記すること

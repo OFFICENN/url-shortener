@@ -1,0 +1,201 @@
+=====================================
+全8アプリ サムネイル画像生成プロンプト集
+=====================================
+
+【共通デザイン仕様】
+・正方形（1:1）サムネイル
+・日本人女性モデル（30代、笑顔、ビジネスカジュアル）
+・PCとスマホのモックアップにアプリ画面を表示
+・グラデーション背景＋キラキラ/光のボケエフェクト
+・上部に【墨付き括弧】付きキャッチコピー（太字・白）
+・サブコピー（やや小さめ）
+・3つの特徴をアイコン付きで表示
+・最下部にCTAボタン（角丸・グラデーション）
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#1 文字カウンター（既存画像あり・参考用）
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：ライトブルー〜ホワイト（#B8D4E8 → #F0F6FB）
+■ モデル：ノートPCを操作する女性（笑顔・右寄り配置）
+■ モックアップ：PC＆スマホに文字カウンターの画面、数字「123」を大きく表示
+
+【テキスト要素】
+・メインコピー：【即使える】もう数えない！
+・サブタイトル：情報発信者用 文字数カウンター
+・キャッチ：入力するだけで一瞬カウント。SNS投稿の"ちょうどいい文字数"がすぐわかる
+・特徴1：📋 コピペですぐ使える
+・特徴2：✅ 文字数も改行もすぐ表示
+・特徴3：🚫 もう数える手間なし！
+・CTAボタン：カンタン文字数チェック START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Light blue to white gradient background with soft sparkle and bokeh effects. A smiling Japanese woman in her 30s using a laptop, positioned on the right side. Desktop monitor and smartphone mockup showing a character counter web app with the number "123" prominently displayed on the left side. Three feature callout bubbles with rounded corners. A blue gradient CTA button at the bottom. Professional, trustworthy, minimal design. Soft natural lighting. High quality, commercial grade.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#2 JSON整形ツール
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：エメラルドグリーン〜ホワイト（#11998e → #E8F8F5）
+■ モデル：PCの画面を見て「おっ」と納得した表情の女性（左寄り配置）
+■ モックアップ：PC画面にJSON整形のビフォーアフター（左:ぎっしり → 右:整形済み）
+
+【テキスト要素】
+・メインコピー：【コピペ一発】ぐちゃぐちゃJSON、即キレイに！
+・サブタイトル：JSON整形 Webツール
+・キャッチ：貼り付けるだけで色分け整形。もうエンジニアに聞かなくていい
+・特徴1：✨ 貼るだけで即整形
+・特徴2：🎨 色分けで構造が一目瞭然
+・特徴3：📋 コピーもワンクリック
+・CTAボタン：JSON整形をカンタン体験 START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Emerald green to white gradient background with soft sparkle and bokeh effects. A smiling Japanese woman in her 30s looking at a laptop screen with a satisfied expression, positioned on the left side. Desktop monitor and smartphone mockup showing a JSON formatter web app with color-highlighted code on the right side. Three feature callout bubbles with rounded corners. A green gradient CTA button at the bottom. Professional, trustworthy, minimal design. Soft natural lighting. High quality, commercial grade.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#3 パスワード生成ツール
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：ピンク〜ラベンダー（#f5576c → #FEF0F5）
+■ モデル：スマホを持って安心した表情の女性（右寄り配置）
+■ モックアップ：PC＆スマホにパスワード生成画面、強度メーターが「強い」（緑）表示
+
+【テキスト要素】
+・メインコピー：【もう悩まない】安全パスワード、ワンクリック生成
+・サブタイトル：パスワード生成 Webツール
+・キャッチ：ボタン1つで強力パスワード完成。使い回しの不安から解放
+・特徴1：🔐 ワンクリックで即生成
+・特徴2：💪 強度メーターで安心確認
+・特徴3：📋 コピーして貼るだけ
+・CTAボタン：安全なパスワードを生成 START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Soft pink to lavender gradient background with soft sparkle and bokeh effects. A smiling Japanese woman in her 30s holding a smartphone with a relieved expression, positioned on the right side. Desktop monitor and smartphone mockup showing a password generator web app with a green strength meter on the left side. A lock icon element. Three feature callout bubbles with rounded corners. A pink gradient CTA button at the bottom. Professional, trustworthy, secure feeling design. Soft natural lighting. High quality, commercial grade.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#4 QRコード生成ツール（既存画像あり・参考用）
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：オレンジ〜ピーチ（#FFA726 → #FFF3E0）
+■ モデル：スマホを持って微笑む女性（左寄り配置）
+■ モックアップ：PC＆スマホにQRコード生成画面、QRコードを大きく表示
+
+【テキスト要素】
+・メインコピー：【広告なし】QRコード作成 Webアプリ！
+・サブタイトル：即、開きます！すぐ開けて使える
+・吹き出し：広告なし
+・特徴1：✔ 無料ですぐ作れる
+・特徴2：✔ コピーだけで一瞬QR生成
+・特徴3：✔ 登録も広告も一切なし
+・CTAボタン：QRコードをカンタン作成 START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Warm orange to peach gradient background with golden sparkle and bokeh effects. A smiling Japanese woman in her 30s holding a smartphone, positioned on the left side. Desktop monitor and smartphone mockup showing a QR code generator web app with a large QR code displayed on the right side. A speech bubble saying "広告なし" (no ads). Three feature callout items with checkmarks. An orange gradient CTA button at the bottom. Warm, friendly, approachable design. Soft natural lighting. High quality, commercial grade.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#5 カラーコード変換アプリ
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：パープル〜ラベンダー（#9b59b6 → #F5EEF8）
+■ モデル：PCを操作しながら色見本を見ている女性（右寄り配置）
+■ モックアップ：PC画面にカラーピッカー＆HEX/RGB/HSL表示、カラフルなプレビュー
+
+【テキスト要素】
+・メインコピー：【デザイナーじゃなくても】カラーコード、秒で変換！
+・サブタイトル：カラーコード変換 Webツール
+・キャッチ：HEX・RGB・HSLを相互変換。色で迷う時間ゼロへ
+・特徴1：🎨 3形式を同時に表示
+・特徴2：🎚️ スライダーで直感操作
+・特徴3：📋 コピーしてすぐ使える
+・CTAボタン：カラーコード変換を体験 START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Purple to lavender gradient background with soft sparkle and bokeh effects. A smiling Japanese woman in her 30s using a laptop, positioned on the right side. Desktop monitor and smartphone mockup showing a color code converter web app with a colorful preview area, color picker, and HEX/RGB/HSL values on the left side. Rainbow color accent elements scattered subtly. Three feature callout bubbles with rounded corners. A purple gradient CTA button at the bottom. Creative, colorful yet professional design. Soft natural lighting. High quality, commercial grade.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#6 年齢・日数計算アプリ
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：コーラルピンク〜イエロー（#fa709a → #fee140 → #FFF8E1）
+■ モデル：カレンダーを見ながら「なるほど！」という表情の女性（左寄り配置）
+■ モックアップ：PC画面に年齢計算の結果画面、カレンダーアイコン
+
+【テキスト要素】
+・メインコピー：【あと何日？が一瞬】日付の計算、もう手動でやらない
+・サブタイトル：年齢・日数計算 Webツール
+・キャッチ：年齢・日数・記念日、入力するだけで即表示。期限管理が劇的にラクに
+・特徴1：🎂 年齢を自動で詳細計算
+・特徴2：📅 あと○日もワンタップ
+・特徴3：🎉 記念日一覧も自動生成
+・CTAボタン：日付計算をカンタン体験 START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Coral pink to soft yellow gradient background with soft sparkle and bokeh effects. A smiling Japanese woman in her 30s looking at a laptop with an "aha" expression, positioned on the left side. Desktop monitor and smartphone mockup showing a date calculator web app with age calculation results and a calendar icon on the right side. Decorative calendar and birthday cake emoji elements. Three feature callout bubbles with rounded corners. A coral pink gradient CTA button at the bottom. Warm, friendly, celebratory design. Soft natural lighting. High quality, commercial grade.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#7 単位変換アプリ
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：ミントグリーン〜ホワイト（#43e97b → #38f9d7 → #F0FFF4）
+■ モデル：資料を見ながらPCを操作する女性（右寄り配置）
+■ モックアップ：PC画面に単位変換の入力画面、⇅の矢印アイコン
+
+【テキスト要素】
+・メインコピー：【全8カテゴリ】長さ・重さ・温度…何でも秒で変換！
+・サブタイトル：単位変換 Webツール
+・キャッチ：インチもポンドもすぐ日本の単位に。海外資料の読み解きがラクになる
+・特徴1：📏 8カテゴリ全対応
+・特徴2：⚡ 入力した瞬間に変換
+・特徴3：🇯🇵 坪・畳にも対応
+・CTAボタン：単位変換をカンタン体験 START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Mint green to white gradient background with soft sparkle and bokeh effects. A smiling Japanese woman in her 30s using a laptop while referencing documents, positioned on the right side. Desktop monitor and smartphone mockup showing a unit converter web app with conversion fields and swap arrows on the left side. Ruler and measurement icon elements. Three feature callout bubbles with rounded corners. A green gradient CTA button at the bottom. Clean, practical, professional design. Soft natural lighting. High quality, commercial grade.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━
+#8 Base64エンコード/デコード
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+■ カラーテーマ：オレンジゴールド〜クリーム（#f6d365 → #fda085 → #FFFCF0）
+■ モデル：ファイルをドラッグ＆ドロップしている感じで操作する女性（左寄り配置）
+■ モックアップ：PC画面にBase64変換の画面、テキスト→変換後の矢印表示
+
+【テキスト要素】
+・メインコピー：【Web担当者の味方】Base64変換、ドラッグだけ！
+・サブタイトル：Base64 エンコード/デコード Webツール
+・キャッチ：テキストも画像もファイルも。ドロップするだけでBase64に即変換
+・特徴1：📝 テキストをリアルタイム変換
+・特徴2：🖼️ 画像もドラッグだけ
+・特徴3：📋 4つのコピー形式に対応
+・CTAボタン：Base64変換をカンタン体験 START! ▶
+
+【画像生成プロンプト（英語）】
+A clean, modern Japanese web service promotional banner, square format 1:1 ratio. Orange gold to cream gradient background with warm sparkle and bokeh effects. A smiling Japanese woman in her 30s using a laptop with a confident expression, positioned on the left side. Desktop monitor and smartphone mockup showing a Base64 encoder/decoder web app with text conversion and arrow icons on the right side. File and image icon elements floating. Three feature callout bubbles with rounded corners. An orange gradient CTA button at the bottom. Warm, professional, tech-savvy design. Soft natural lighting. High quality, commercial grade.
+
+
+=====================================
+■ 使い方のヒント
+=====================================
+
+1. 上記の英語プロンプトをAI画像生成ツール（Canva AI / Midjourney / DALL-E 等）に入力
+2. 生成された画像をベースに、Canva等でテキスト要素を日本語で重ねる
+3. テキスト配置は既存の文字カウンター＆QRコードの画像レイアウトに合わせる
+
+【推奨ワークフロー】
+① AI画像生成 → 背景＋モデル＋モックアップのベース画像を作成
+② Canva → テキスト・アイコン・CTAボタンを日本語で配置
+③ 統一感のためフォントは全アプリ共通で使用（例：Noto Sans JP Bold）
+
+【統一ルール】
+・フォント：太めのゴシック体（Noto Sans JP / M PLUS 1p Bold 等）
+・メインコピーの【】内は強調色
+・CTAボタンはカラーテーマに合わせたグラデーション
+・モデルの雰囲気は「信頼感のある30代日本人女性」で統一

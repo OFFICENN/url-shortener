@@ -1,0 +1,138 @@
+════════════════════════════════════════════════════════════
+  Webアプリ紹介画像 生成プロンプト（OFFICENN用）
+  スタイル：商用写真風 / 30代日本人女性モデル / デバイスモックアップ
+  推奨サイズ：920×1104px（STORESバナー）
+════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+■ 共通構造（各アプリで変わる部分は【 】で示す）
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A clean, modern Japanese web service promotional banner image (920x1104px).
+【カラー】soft gradient background with subtle【カラー系】sparkle bokeh effects and light particles.
+A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a【表情】expression, positioned on the left side of the image.
+On the right side, a desktop monitor and a smartphone mockup displaying【アプリ画面の説明】.
+Decorative floating【装飾アイテム】scattered subtly around the mockups.
+【雰囲気】atmosphere.
+Professional commercial photography style with soft natural window lighting.
+Clean composition with space for text overlay at the top and bottom.
+High quality, 4K, commercial grade advertisement.
+Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+■ アプリ別プロンプト（コピペ用・完成版）
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+【#1 文字カウンター】char-counter
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Sky blue (#0ea5e9) to light cyan (#67e8f9) soft gradient background with subtle blue sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a focused and satisfied expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a character counter web application interface with real-time character count numbers, word count, progress bars, and text input area. Decorative floating text characters, numbers, and document page icons scattered subtly around the mockups. Focused, productive, clean atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#2 JSON整形ツール】json-formatter
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Emerald green (#10b981) to mint (#6ee7b7) soft gradient background with subtle green sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a satisfied and accomplished expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a JSON formatter web application interface with messy code transforming into neatly indented formatted code with syntax highlighting. Decorative floating code brackets { }, curly braces, and sparkle effects scattered subtly around the mockups. Clean, organized, professional atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#3 パスワード生成ツール】password-generator
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Purple (#8b5cf6) to lavender (#c4b5fd) soft gradient background with subtle purple sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a confident and reassured expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a password generator web application interface with a generated password, strength meter bar, length slider, and copy button. Decorative floating lock icons, key icons, shield symbols, and random characters scattered subtly around the mockups. Secure, trustworthy, modern atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#4 QRコード生成ツール】qr-generator
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Rose pink (#f43f5e) to soft pink (#fda4af) soft gradient background with subtle pink sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a delighted and impressed expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a QR code generator web application interface with a colorful QR code, color picker, and download buttons. Decorative floating QR code patterns, smartphone scan icons, and small sparkles scattered subtly around the mockups. Playful, creative, tech-forward atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#5 カラーコード変換】color-converter
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Rainbow gradient from pink (#ec4899) through orange (#f97316) to blue (#3b82f6) soft gradient background with subtle colorful sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a creative and inspired expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a color code converter web application interface with a color picker wheel, HEX/RGB/HSL value displays, and color preview swatches. Decorative floating paint drops, color swatches, and hex code labels scattered subtly around the mockups. Colorful, creative, design-oriented atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#6 年齢・日数計算】date-calculator
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Coral pink (#fa709a) to warm yellow (#fee140) soft gradient background with subtle golden sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a happy surprised expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a date calculator web application interface with calendar icons and numerical results. Decorative floating calendar page icons and birthday cake illustrations scattered subtly around the mockups. Warm, friendly, celebratory atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#7 単位変換】unit-converter
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Teal (#14b8a6) to light teal (#5eead4) soft gradient background with subtle teal sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with an impressed and efficient expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a unit converter web application interface with conversion input fields, unit selector dropdowns, and instant conversion results. Decorative floating ruler icons, measurement unit symbols (px, rem, cm, kg), and bidirectional arrows scattered subtly around the mockups. Precise, efficient, professional atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#8 Base64エンコード/デコード】base64-tool
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Indigo (#6366f1) to soft violet (#a5b4fc) soft gradient background with subtle indigo sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with an amazed and enlightened expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying a Base64 encode/decode web application interface with text input and encoded output panels, tab switching between text/image/file modes, and copy buttons. Decorative floating transformation arrows, code characters, and binary data symbols scattered subtly around the mockups. Tech-savvy, intelligent, professional atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#32 画像圧縮ツール】image-compressor
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Emerald green (#10b981) to teal (#14b8a6) soft gradient background with subtle green sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with a relieved and satisfied expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying an image compression web application interface with before/after file size comparison, a quality slider, and compressed image thumbnails. Decorative floating image file icons, downward arrows showing size reduction, and small sparkles scattered subtly around the mockups. Clean, efficient, productive atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+【#31 SEO診断ツール】seo-checker
+──────────────────────
+A clean, modern Japanese web service promotional banner image (920x1104px). Deep blue (#1e40af) to cyan (#06b6d4) soft gradient background with subtle blue sparkle bokeh effects and light particles. A smiling Japanese woman in her early 30s, light brown hair, wearing a white blouse, sitting at a desk looking at a laptop screen with an analytical and confident expression, positioned on the left side of the image. On the right side, a desktop monitor and a smartphone mockup displaying an SEO checker web application interface with a circular score gauge showing a high score, diagnostic result cards with checkmarks and warning icons, and a stats grid with page metrics. Decorative floating magnifying glass icons, search bar elements, checklist icons, and small sparkles scattered subtly around the mockups. Analytical, professional, trustworthy atmosphere. Professional commercial photography style with soft natural window lighting. Clean composition with space for text overlay at the top and bottom. High quality, 4K, commercial grade advertisement. Do NOT include any English text except "OFFICENN" watermark in the bottom-left corner at 60% opacity.
+──────────────────────
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+■ テキストオーバーレイ（画像生成後に手動で追加）
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+画像生成AIはテキスト描画が不安定なため、
+以下のテキストは画像生成後にCanvaやFigma等で追加する。
+
+#1  文字カウンター  → 「あと何文字？」が一瞬でわかる
+#2  JSON整形       → ぐちゃぐちゃJSONを一発キレイに
+#3  パスワード生成  → もう悩まない！最強パスワード
+#4  QRコード生成    → 3秒でQRコード、色も自由自在
+#5  カラーコード変換 → HEX？RGB？もう迷わない
+#6  年齢・日数計算  → あの日から何日？一発計算
+#7  単位変換       → px→rem 一瞬で変換！
+#8  Base64変換     → 暗号みたいな文字列、即変換
+#31 SEO診断       → そのHTML、SEO大丈夫？即診断
+#32 画像圧縮       → 画像が重い？ 一瞬で軽くなる
+
+サブコピー（各アプリ共通で使い回し可）：
+「インストール不要・ブラウザだけで使えるWebツール」
+「セキュアにファイル軽量化」（#32用）
+「HTMLを貼るだけでSEOスコア化」（#31用）
+
+OFFICENNウォーターマーク → 左下、白、60%透過
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+■ バリエーションの作り方
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+同じアプリでも印象を変えたい場合、プロンプト末尾に追加：
+
+・女性の服装を変える → 「wearing a light blue cardigan instead」
+・季節感を出す     → 「with cherry blossom petals floating in the background」
+・明るさを変える   → 「brighter, more vivid lighting with sunbeams」
+・暖色系にする     → 「use a warm sunset gradient background instead」
+・モデルのポーズ   → 「standing and pointing at the screen with excitement」
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+■ 一貫性を保つポイント
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+・30代日本人女性（ライトブラウンヘア、白ブラウス）
+・左にモデル、右にPC＆スマホのモックアップ
+・アプリの画面がモックアップに表示されている
+・アプリのテーマカラーに合わせたグラデーション背景
+・キラキラ/ボケエフェクトで高級感
+・自然光の商用写真スタイル
+・テキストオーバーレイ用の余白を上下に確保
+・「OFFICENN」ウォーターマーク（左下、白、60%透過）

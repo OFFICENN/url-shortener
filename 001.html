@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文字カウンターアプリ 操作説明書</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 10px;
+            color: #0056b3;
+        }
+        h2 {
+            border-left: 4px solid #0056b3;
+            padding-left: 10px;
+            margin-top: 30px;
+            background-color: #f8f9fa;
+            padding: 10px;
+        }
+        h3 {
+            color: #444;
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        ul {
+            margin-bottom: 20px;
+        }
+        .url-box {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            word-break: break-all;
+        }
+        .disclaimer {
+            font-size: 0.9em;
+            color: #555;
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>文字カウンターアプリ 操作説明書</h1>
+
+    <h2>1. 商品の特徴</h2>
+    <p>本アプリは、入力したテキストの文字数や単語数をリアルタイムでカウントするブラウザツールです。インストール不要で、PCやスマートフォンからすぐにご利用いただけます。</p>
+    <ul>
+        <li><strong>リアルタイム詳細カウント：</strong> スペースを含めた文字数、スペースを除いた文字数、単語数などを即座に表示します。</li>
+        <li><strong>便利なプリセット機能：</strong> 各種SNS（Twitter、Instagramなど）やブログに最適な文字数制限をワンタッチで設定でき、プログレスバーで視覚的に確認できます。</li>
+        <li><strong>ダークモード対応：</strong> 目に優しいダークモードを搭載しており、環境に合わせてワンタッチで切り替えが可能です。</li>
+    </ul>
+
+    <h2>2. 開くURL</h2>
+    <p>以下の専用URLにアクセスしてアプリをご利用ください。</p>
+    <div class="url-box">
+        URL: 【ここに専用URLを記載してください / 例: https://xxx.vercel.app】
+    </div>
+    <p>※ブラウザのブックマーク（お気に入り）に登録しておくと、次回からのアクセスが便利です。</p>
+
+    <h2>3. 操作説明</h2>
+    
+    <h3>テキスト入力とカウント機能</h3>
+    <p>画面中央のテキストエリアに文字を入力すると、以下の5項目がリアルタイムで自動計算され表示されます。</p>
+    <table>
+        <tr>
+            <th>項目</th>
+            <th>説明</th>
+        </tr>
+        <tr>
+            <td>文字数（スペース含む）</td>
+            <td>全角・半角スペースを含むすべての文字数</td>
+        </tr>
+        <tr>
+            <td>文字数（スペース除く）</td>
+            <td>スペースを除いた文字数</td>
+        </tr>
+        <tr>
+            <td>単語数</td>
+            <td>スペースで区切られた単語の数</td>
+        </tr>
+        <tr>
+            <td>行数</td>
+            <td>改行で区切られた行の数</td>
+        </tr>
+        <tr>
+            <td>段落数</td>
+            <td>空行で区切られた段落の数</td>
+        </tr>
+    </table>
+
+    <h3>便利なボタン操作</h3>
+    <ul>
+        <li><strong>コピーボタン：</strong> テキストエリアに入力した内容をクリップボードにコピーします。成功すると「コピーしました」と通知が表示されます。</li>
+        <li><strong>クリアボタン：</strong> テキストエリアの内容をすべて消去し、リセットします。</li>
+    </ul>
+
+    <h3>文字数制限プリセット</h3>
+    <p>テキストエリアの上にあるプリセットボタンを押すと、文字数制限モードに切り替わります。以下の用途に合わせたプリセットが用意されています。</p>
+    <ul>
+        <li>Twitter (140文字)</li>
+        <li>Instagram キャプション (2,200文字)</li>
+        <li>note 見出し (100文字)</li>
+        <li>メタディスクリプション (120文字)</li>
+        <li>ブログタイトル (32文字)</li>
+        <li>カスタム (任意の数値を入力可能)</li>
+    </ul>
+    <p><strong>プログレスバーの見方：</strong><br>
+    プリセットを選択すると入力欄の下にバーが表示されます。<br>
+    ・青色: 通常（制限の80%まで）<br>
+    ・黄色: 残り少ない（80%超過）<br>
+    ・赤色: 文字数超過（超過文字数も表示されます）<br>
+    ※「なし」ボタンを押すと制限モードを解除できます。</p>
+
+    <h3>ダークモードの切り替え</h3>
+    <p>画面右上の丸いボタンで、画面のテーマカラーを切り替えることができます。</p>
+    <ul>
+        <li>🌙（月アイコン）： ダークモードに切り替え</li>
+        <li>☀️（太陽アイコン）： ライトモードに切り替え</li>
+    </ul>
+    <p>初回アクセス時は、お使いの端末（PC/スマホ）のシステム設定に合わせて自動で表示されます。手動で切り替えた場合は、次回以降もその設定が記憶されます。</p>
+
+    <h2>4. 免責事項</h2>
+    <div class="disclaimer">
+        <ul>
+            <li>本アプリの利用によって生じた、いかなるトラブルや損失・損害等につきましても、提供者は一切の責任を負いかねます。</li>
+            <li>文字数等のカウントロジックには万全を期しておりますが、特殊な文字や記号、ご利用のブラウザ環境によっては、各SNSやプラットフォーム側の実際のカウント数と微小な差異が生じる場合がございます。最終的な文字数確認は、ご自身の判断と責任で行っていただきますようお願いいたします。</li>
+            <li>本アプリは予告なく仕様変更、またはサービスの提供を中断・終了する場合がございます。あらかじめご了承ください。</li>
+        </ul>
+    </div>
+
+</body>
+</html>
